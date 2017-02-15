@@ -1,1 +1,0 @@
-![the distance formula ](https://zhidao.baidu.com/question/461399469.html)
